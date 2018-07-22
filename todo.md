@@ -2,6 +2,8 @@
 - dash hosts last n hosts, active hosts 24hr
 - host details, top devices &etc.
 - avahi scan info
+- alerts -> new hosts, new devices, bad hosts, certain errors &etc.
+- pull bad hosts for alert generation
 - get ipv6 for devices
 - wifi stats
 - bluetooth stats
