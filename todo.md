@@ -1,0 +1,5 @@
+- device top hosts
+- dash hosts last n hosts, active hosts 24hr
+- host details, top devices &etc.
+- avahi scan info
+- get ipv6 for devices
