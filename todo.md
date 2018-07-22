@@ -3,3 +3,5 @@
 - host details, top devices &etc.
 - avahi scan info
 - get ipv6 for devices
+- wifi stats
+- bluetooth stats
