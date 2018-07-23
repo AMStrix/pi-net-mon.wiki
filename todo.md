@@ -1,6 +1,7 @@
 - secure gql resolvers
 - device top hosts
-- dash hosts last n hosts, active hosts 24hr
+- system -> db sizes, cpu, memory, uptime (some on dashboard too)
+- ~~dash hosts last n hosts, active hosts 24hr~~
 - host details, top devices &etc.
 - avahi scan info
 - alerts -> new hosts, new devices, bad hosts, certain errors &etc.
