@@ -1,3 +1,4 @@
+- device birthday (determine new devices)
 - secure gql resolvers
 - device top hosts
 - system -> db sizes, cpu, memory, uptime (some on dashboard too)
