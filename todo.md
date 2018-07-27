@@ -10,3 +10,4 @@
 - get ipv6 for devices
 - wifi stats
 - bluetooth stats
+- use https://isc.sans.edu/api/ to gather info on ips, ports, etc.
