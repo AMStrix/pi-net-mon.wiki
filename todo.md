@@ -1,7 +1,7 @@
 - device birthday (determine new devices)
 - secure gql resolvers
 - device top hosts
-- system -> db sizes, cpu, memory, uptime (some on dashboard too)
+- system -> db sizes, cpu, memory, bro logs size, uptime (some on dashboard too)
 - ~~dash hosts last n hosts, active hosts 24hr~~
 - host details, top devices &etc.
 - avahi scan info
@@ -11,3 +11,4 @@
 - wifi stats
 - bluetooth stats
 - use https://isc.sans.edu/api/ to gather info on ips, ports, etc.
+- bro log explorer
