@@ -1,4 +1,5 @@
-- device birthday (determine new devices)
+- update host/latestIp on bro events
+- ~~device birthday (determine new devices)~~
 - secure gql resolvers
 - device top hosts
 - system -> db sizes, cpu, memory, bro logs size, uptime (some on dashboard too)
